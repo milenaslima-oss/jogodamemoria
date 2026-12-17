@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Jogo da Memória</h1>
+            <p>Encontre os 8 pares antes que o tempo acabe!</p>
+        </header>
+
+        <section class="painel" aria-label="Informações da partida">
+            <div class="info">
+                <span class="rotulo">Tempo</span>
+                <strong id="tempo">120</strong>
+            </div>
+            <div class="info">
+                <span class="rotulo">Tentativas</span>
+                <strong id="tentativas">0</strong>
+            </div>
+            <div class="info">
+                <span class="rotulo">Pares</span>
+                <strong id="pares">0 / 8</strong>
+            </div>
+        </section>
+
+        <button id="botao-iniciar" type="button">Iniciar partida</button>
+
+        <p id="mensagem" role="status" aria-live="polite">
+            Clique em “Iniciar partida” para começar.
+        </p>
+
+        <section id="tabuleiro" class="tabuleiro" aria-label="Tabuleiro do jogo da memória">
+            <!-- As cartas são criadas pelo JavaScript. -->
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #20243a;
+    background: linear-gradient(135deg, #e8efff, #f8eaff);
+}
+
+.container {
+    width: min(100%, 620px);
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 8px;
+    color: #46358b;
+}
+
+header p {
+    margin-top: 0;
+    color: #555b73;
+}
+
+.painel {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 24px 0 18px;
+}
+
+.info {
+    padding: 12px 8px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 3px 12px #34345a18;
+}
+
+.rotulo {
+    display: block;
+    margin-bottom: 5px;
+    color: #666b80;
+    font-size: 0.9rem;
+}
+
+.info strong {
+    font-size: 1.35rem;
+    color: #46358b;
+}
+
+#botao-iniciar {
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 10px;
+    color: white;
+    background: #5946b2;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#botao-iniciar:hover {
+    background: #46358b;
+}
+
+#botao-iniciar:focus-visible,
+.carta:focus-visible {
+    outline: 3px solid #ffbf47;
+    outline-offset: 3px;
+}
+
+#mensagem {
+    min-height: 24px;
+    margin: 16px 0;
+    font-weight: bold;
+    color: #46358b;
+}
+
+.tabuleiro {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.carta {
+    display: grid;
+    place-items: center;
+    min-height: 105px;
+    border: 0;
+    border-radius: 14px;
+    background: #5946b2;
+    color: white;
+    font-size: 2.3rem;
+    cursor: pointer;
+    box-shadow: 0 4px 10px #34345a22;
+    transition: transform 0.15s, background 0.15s;
+}
+
+.carta:hover:not(:disabled) {
+    transform: translateY(-3px);
+}
+
+.carta.revelada,
+.carta.encontrada {
+    background: #ffffff;
+    color: #20243a;
+}
+
+.carta.encontrada {
+    border: 3px solid #45a878;
+    cursor: default;
+}
+
+.carta:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+@media (max-width: 420px) {
+    .tabuleiro {
+        gap: 8px;
+    }
+
+    .carta {
+        min-height: 78px;
+        font-size: 1.8rem;
+    }
+}
